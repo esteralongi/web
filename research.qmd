@@ -1,11 +1,5 @@
 ## Research {.central}
 
-My research focuses on the methodological side of statistics, with interests in
-replicability, Bayesian analysis, causal inference and mediation analysis,
-and applications to psychological and genomics research.
-
----
-
 #### [Preprints]{.blue} {.central}
 
 1. [**Alongi, E.**]{style="text-decoration: underline;"}, Gianmarco Altoè, Giovanni Parmigiani (2026).
