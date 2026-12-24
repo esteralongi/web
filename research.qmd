@@ -8,11 +8,7 @@ and applications to psychological and genomics research.
 
 #### [Preprints]{.blue} {.central}
 
-1. Benussi, D., [**Alongi, E.**]{style="text-decoration: underline;"}, and Banzato, E. (2026).
-**Leave-one-out testing for node-level differences in Gaussian graphical models.**
-[\[arXiv\]](https://arxiv.org/abs/2601.15896)
-
-2. [**Alongi, E.**]{style="text-decoration: underline;"}, Gianmarco Altoè, Giovanni Parmigiani (2026).
+1. [**Alongi, E.**]{style="text-decoration: underline;"}, Gianmarco Altoè, Giovanni Parmigiani (2026).
 **The Quantification of Replicability**
 [\[arXiv\]](https://arxiv.org/abs/2610.14407)
 
@@ -20,10 +16,19 @@ and applications to psychological and genomics research.
 
 #### [Articles in refereed journals]{.blue} {.central}
 
+1. Benussi, D., [**Alongi, E.**]{style="text-decoration: underline;"}, and Banzato, E. (2026).
+**Leave-one-out testing for node-level differences in Gaussian graphical models.**
+*Journal of Statistical Planning and Inference*.
+[\[Pub\]](https://doi.org/10.1016/j.jspi.2026.106486)
+
+---
+
+#### [Conference Proceedings]{.blue} {.central}
+
 1. [**Alongi, E.**]{style="text-decoration: underline;"}, Scarpa, B., and Capizzi, G. (2025).
 **Surveillance of fraudulent activities through dynamic networks.**
 In E. di Bella et al. (Eds.), *Statistics for Innovation II* (pp. 32–38). Springer Nature Switzerland.
-[\[Pub\]](https://link.springer.com/book/9783031963032)
+[\[Pub\]](https://doi.org/10.1007/978-3-031-96303-2_6)
 
 ---
 
@@ -31,5 +36,3 @@ In E. di Bella et al. (Eds.), *Statistics for Innovation II* (pp. 32–38). Spri
 
 1. [**Alongi, E.**]{style="text-decoration: underline;"}, Gianmarco Altoè, Giovanni Parmigiani (2026+).
 **Identifiability of the Mediator–Outcome Residual Correlation in Causal Mediation**
-
-

@@ -34,10 +34,6 @@ Moderator: M. O. Epifania.
 
 ---
 
-**Psicostat**, Padova, Italy, April — *Rethinking Replicability: a Unified Bayesian Framework for Multiple Facets* — [Contributed talk]{.gyellow}
-
----
-
 [2025]{.blue}
 
 **SIS 2025**, Genova, Italy, June — *Surveillance of fraudulent activities through dynamic networks* — [Contributed talk]{.gyellow}
