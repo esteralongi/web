@@ -5,7 +5,7 @@ project:
 
 website:
   title: "Ester Alongi"
-  favicon: images/Photo Ester Alongi.jpeg
+  favicon: images/Photo Ester Alongi.jpg
   description: "Ester Alongi is a statistician working on replicability and mediation analysis applied to psychology and genomics research."
   navbar: 
     title: Ester Alongi
